@@ -98,7 +98,7 @@ Vad gäller jquery så behöver man inte som webbutvecklare minifiera befintlig 
 
 ***
 
-##CDN för bättre prestaqnd (PROBLEM)
+##CDN för bättre prestanda (PROBLEM)
 ####Teori:
 För att få ytterligare snabbare laddningstid rekommenderas i många fall att man flyttar länkade resurser till ett "content delivery network". Något som absolut talar för ett CDN, är att användaren har/får tillgång till resurser på kortare avstånd. Vilket kommer att innebära kortare svarstider och snabbare leveranser av resurser. [6]
 
