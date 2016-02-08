@@ -1,4 +1,4 @@
-###HTTP 404
+##HTTP 404
 För att eliminera risken för onödigt många anrop mot en webbserver ligger det utvecklarens ansvar att rensa bort all kod som genererar något som servern måste behandla. Att servern returnerar en 404 på en applikations startsida bör inte förekomma
 
 ***
