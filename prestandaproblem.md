@@ -1,13 +1,14 @@
-##HTTP 404
-För att eliminera risken för onödigt många anrop mot en webbserver ligger det utvecklarens ansvar att rensa bort all kod som genererar något som servern måste behandla. Att servern returnerar en 404 på en applikations startsida bör inte förekomma
+##HTTP 404 (PROBLEM)
+####Teori:
+För att eliminera risken för onödigt många anrop mot en webbserver ligger det utvecklarens ansvar att rensa bort all kod som genererar något som servern måste behandla. Detta till stor del för att minska på total laddningstiden för en webbläsare[3]
 
 ***
 
-####Anrop:
-GET: localhost:3000
-
 ####Åtgärd:
 Kontroller vikten av resursen. Alternativt rensa eller kommentera ut kod.
+
+####Anrop:
+GET: localhost:3000
 
 <img src="./materialize.png" alt="Drawing" style="width: 20px;"/>
 * Chrome Inspector markerar saknad resurs med röd markering
