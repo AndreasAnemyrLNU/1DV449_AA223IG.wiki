@@ -10,4 +10,6 @@
 
 [6] S.S Författare, "Rule2: Use a Content Delivery Network," i High Performance Web Sites: Essential Knowledge for Frontend Engineers, Andy Orman, United States of America: O'reilley, 2007.
 
-[7] S.S Författare, "10: Minify Javascripts," i High Performance Web Sites: Essential Knowledge for Frontend Engineers, Andy Orman, United States of America: O'reilley, 2007.
+[7] S.S Författare, "Rule 10: Minify Javascripts," i High Performance Web Sites: Essential Knowledge for Frontend Engineers, Andy Orman, United States of America: O'reilley, 2007.
+
+[8] S.S Författare, "Rule 8: Make Javascript and CSS external," i High Performance Web Sites: Essential Knowledge for Frontend Engineers, Andy Orman, United States of America: O'reilley, 2007.
