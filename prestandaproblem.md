@@ -1,3 +1,3 @@
 Anrop som ger 404....
 
-<img src="./lgf.jpg" alt="Drawing" style="width: 20px;"/>
+<img src="./materialize.png" alt="Drawing" style="width: 20px;"/>
