@@ -22,7 +22,7 @@ POST: http://localhost:3000/message
 * Chrome Inspector markerar bla ett saknar javascript som är inlänkat
 
 ####Åtgärd:
-Vid inloggning saknas länkat script.
+Vid inloggning saknas länkat script. Kontrollera vad skriptet är ämnat för innan länken tas bort. Ett alternativ är att kommentera ut det tills vidare.
 
 ***
 
@@ -92,4 +92,4 @@ För att påskynda inladdningn av javascript kan man till exempel använda sig a
 * Exempel på ej minifierad jquery kod från messy labbage.
 
 ####Åtgärd:
-Vad gäller jquery kan behöver man inte själv minifiera befintlig kodbas. Istället länkar man om till minifierad version. Det rekommenderas då jquery blir tungt
+Vad gäller jquery kan behöver man inte själv minifiera befintlig kodbas. Istället länkar man om till minifierad version. Det rekommenderas då jquery blir tungt[2]
