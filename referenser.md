@@ -8,3 +8,5 @@
 
 [5] S.S Författare, "Rule6: Put Scripts at the Bottom," i High Performance Web Sites: Essential Knowledge for Frontend Engineers, Andy Orman, United States of America: O'reilley, 2007.
 
+[6] S.S Författare, "Rule2: Use a Content Delivery Network," i High Performance Web Sites: Essential Knowledge for Frontend Engineers, Andy Orman, United States of America: O'reilley, 2007.
+
