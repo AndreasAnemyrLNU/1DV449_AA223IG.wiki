@@ -21,7 +21,7 @@ POST: http://localhost:3000/message
 Vid inloggning saknas länkat script.
 
 <img src="./missing_js.png" alt="Drawing" style="width: 20px;"/>
-* Chrome Inspector markerar saknad resurs med röd markering
+* Chrome Inspector markerar bla ett saknar javascript som är inlänkat
 
 ***
 
