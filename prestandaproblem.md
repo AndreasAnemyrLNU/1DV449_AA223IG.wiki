@@ -1,6 +1,6 @@
 ##HTTP 404 (PROBLEM)
 ####Teori:
-För att eliminera risken för onödigt många anrop mot en webbserver ligger det utvecklarens ansvar att rensa bort all kod som genererar något som servern måste behandla. Detta till stor del för att minska på total laddningstiden för en webbläsare[4]
+För att eliminera risken för onödigt många anrop mot en webbserver ligger det på webbutvecklarnas ansvar att rensa bort eventuell kod som genererar onödiga frågor som servern måste besvara/behandla. I det fall att webbutvecklare inte tar det ansvaret riskerar man att användaren får en sämre laddningstid. Vilket även innebär sämre upplevelse för användaren.[4]
 
 ***
 
