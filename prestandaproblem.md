@@ -92,4 +92,4 @@ För att påskynda inladdningn av javascript kan man till exempel använda sig a
 * Exempel på ej minifierad jquery kod från messy labbage.
 
 ####Åtgärd:
-Vad gäller jquery kan behöver man inte själv minifiera befintlig kodbas. Istället länkar man om till minifierad version. Det rekommenderas då jquery blir tungt[2]
+Vad gäller jquery så behöver man inte som webbutvecklare minifiera befintlig kodbas på egen hand. Istället länkar man om till identisk skript i minifierad form. Detta skript finna hos Jquery. Det rekommenderas starkt då jquery blir tungt[2]
