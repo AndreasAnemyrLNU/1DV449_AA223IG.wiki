@@ -9,7 +9,9 @@ Laboration 2
 
 * **Frågeställningar att besvara**
  * Säkerhetsproblem
- * Prestandaproblem (främst front-end - vi fokuserar inte på kodoptimeringar i back-end)
+ * Prestandaproblem
  * Egna övergripande reflektioner
+
+####Se sidebar för besvarade frågeställningar...
 
 ***
