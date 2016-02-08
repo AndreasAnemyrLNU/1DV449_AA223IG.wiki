@@ -1,11 +1,8 @@
 ##HTTP 404 (PROBLEM)
 ####Teori:
-För att eliminera risken för onödigt många anrop mot en webbserver ligger det utvecklarens ansvar att rensa bort all kod som genererar något som servern måste behandla. Detta till stor del för att minska på total laddningstiden för en webbläsare[3]
+För att eliminera risken för onödigt många anrop mot en webbserver ligger det utvecklarens ansvar att rensa bort all kod som genererar något som servern måste behandla. Detta till stor del för att minska på total laddningstiden för en webbläsare[4]
 
 ***
-
-####Åtgärd:
-Kontroller vikten av resursen. Alternativt rensa eller kommentera ut kod.
 
 ####Anrop:
 GET: localhost:3000
@@ -13,21 +10,24 @@ GET: localhost:3000
 <img src="./materialize.png" alt="Drawing" style="width: 20px;"/>
 * Chrome Inspector markerar saknad resurs med röd markering
 
+####Åtgärd:
+Kontroller vikten av resursen. Alternativt rensa eller kommentera ut kod.
+
 ***
 
 ####Anrop:
 POST: http://localhost:3000/message
 
-####Åtgärd:
-Vid inloggning saknas länkat script.
-
 <img src="./missing_js.png" alt="Drawing" style="width: 20px;"/>
 * Chrome Inspector markerar bla ett saknar javascript som är inlänkat
+
+####Åtgärd:
+Vid inloggning saknas länkat script.
 
 ***
 
 ##Javascript
-En grundregel som är rekommenderat att följa är att man gör inlänkning till javascript efter att större delen av DOM-trädet har genomförts. Det betyder att om man som profesionell webbutvecklare väljer att placera en inlänkning på ett annat ställe än precis innan sluttaggen av body gör man det för att man vet att det inte påverkar användaren på ett negativst sätt. För denna applikationen bör man troligen placera inlänkningen från head till body.[1]
+En grundregel som är rekommenderat att följa är att man gör inlänkning till javascript efter att större delen av DOM-trädet har genomförts. Det betyder att om man som profesionell webbutvecklare väljer att placera en inlänkning på ett annat ställe än precis innan sluttaggen av body gör man det för att man vet att det inte påverkar användaren på ett negativst sätt. För denna applikationen bör man troligen placera inlänkningen från head till body.[1][5]
 
 ####Anrop:
 GET: localhost:3000
