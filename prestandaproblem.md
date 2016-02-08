@@ -49,6 +49,8 @@ För att påskynda inladdningn av javascript kan man till exempel använda sig a
 
 ***
 
+####Ej minisierad Jquery
+
     	for ( ; i < length; i++ ) {
 		// Only deal with non-null/undefined values
 		if ( (options = arguments[ i ]) != null ) {
@@ -87,3 +89,6 @@ För att påskynda inladdningn av javascript kan man till exempel använda sig a
 	return target;
 
 * Exempel på ej minifierad jquery kod från messy labbage.
+
+####Åtgärd:
+Vad gäller jquery kan behöver man inte själv minifiera befintlig kodbas. Istället länkar man om till minifierad version. Det rekommenderas då jquery blir tungt
