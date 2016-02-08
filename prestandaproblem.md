@@ -1,3 +1,3 @@
 Anrop som ger 404....
 
-![materialize](./lgf.jpg)
+![materialize](lgf.jpg)
