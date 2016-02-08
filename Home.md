@@ -6,7 +6,10 @@ Laboration 2
  * Studenid: aa223ig
 
 ***
-####Frågeställningar
-Säkerhetsproblem
-Prestandaproblem (främst front-end - vi fokuserar inte på kodoptimeringar i back-end)
-Egna övergripande reflektioner
+
+* **Frågeställningar**
+ * Säkerhetsproblem
+ * Prestandaproblem (främst front-end - vi fokuserar inte på kodoptimeringar i back-end)
+ * Egna övergripande reflektioner
+
+***
