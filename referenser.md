@@ -6,3 +6,5 @@
 
 [4] S.S Författare, "Rule1: Make Fewer HTTP Requests," i High Performance Web Sites: Essential Knowledge for Frontend Engineers, Andy Orman, United States of America: O'reilley, 2007.
 
+[5] S.S Författare, "Rule6: Put Scripts at the Bottom," i High Performance Web Sites: Essential Knowledge for Frontend Engineers, Andy Orman, United States of America: O'reilley, 2007.
+
