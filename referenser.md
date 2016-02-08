@@ -2,3 +2,7 @@
 
 [2] Jquery [Online] Tillgänglig https://jquery.com/download/ [Hämtad: 8 Februari, 2016]
 
+[3] Douglas Crockford Författare, http://www.crockford.com, 2003-12-04, [Format] Tillgänglig: http://www.crockford.com/javascript/jsmin.html [Hämtad: 8 Februar, 2016]
+
+[4] S.S Författare, "Rule1: Make Fewer HTTP Requests," i High Performance Web Sites: Essential Knowledge for Frontend Engineers, Andy Orman, United States of America: O'reilley, 2007.
+
