@@ -42,5 +42,7 @@ Analysera koden och eventuellt flytta precis innan sluttaggen för body.
 ##Minifiera Javascript
 För att påskynda inladdningn av javascript kan man till exempel använda sig av Douglas Crockfords minifieringsverktyg JSMin. Verktyget kan analysera koden och ta bort tecken som inte behöver finnas i den kod som publiceras. Detta omfattar till stor del kommentarer och white spaces 
 
-    asdf
+####Exempelkode (ej från laborationens applikation)
+    var is={ie:navigator.appName=='Microsoft InternetExplorer',java:navigator.javaEnabled(),ns:navigator.appName=='Netscape',ua:navigator.userAgent.toLowerCase(),version:parseFloat(navigator.appVersion.substr(21))||parseFloat(navigator.appVersion),win:navigator.platform=='Win32'}is.mac=is.ua.indexOf('mac')>=0;if(is.ua.indexOf('opera')>=0{is.ie=is.ns=false;is.opera=true;}if(is.ua.indexOf('gecko')>=0){is.ie=is.ns=false;is.gecko=true;}  
 
+* Exempel på minifierad javascript med hjälp av Crockfords JSMin. [2]
