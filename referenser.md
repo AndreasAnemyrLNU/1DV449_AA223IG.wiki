@@ -13,3 +13,5 @@
 [7] S.S Författare, "Rule 10: Minify Javascripts," i High Performance Web Sites: Essential Knowledge for Frontend Engineers, Andy Orman, United States of America: O'reilley, 2007.
 
 [8] S.S Författare, "Rule 8: Make Javascript and CSS external," i High Performance Web Sites: Essential Knowledge for Frontend Engineers, Andy Orman, United States of America: O'reilley, 2007.
+
+[9] Wikipedia [Online] Tillgänglig: https://en.wikipedia.org/wiki/Cross-site_request_forgery [Hämtad: 9 Februari, 2016]
