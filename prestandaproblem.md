@@ -25,4 +25,5 @@ GET: localhost:3000
 Analysera koden och eventuellt flytta precis innan sluttaggen för body.
 
 <img src="./head_js.png" alt="Drawing" style="width: 20px;"/>
-
+Bildtext: Tveksam placering av inlänkade javascript
+***
