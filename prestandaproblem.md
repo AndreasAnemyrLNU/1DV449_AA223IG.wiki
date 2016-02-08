@@ -106,3 +106,9 @@ För att få ytterligare snabbare laddningstid rekommenderas i många fall att m
 
 ####Åtgärd:
 En första åtgärd är att testa att länka jquery till existerande CDN för att se om laddningstiderna blir bättre. Noterbart är att det är när applikationen publiceras som jämförelsen blir rättvis. Sitter man i sin lokala miljö har givetvis ett CDN mycket svårt att matcha din lokala dator.
+
+##Inline ska beaktas (Problem)
+Den aktuella applikationen innehåller både inline javascript och inline css. Detta kan orsaka problem då detta inte erbjuder samma möjligheter för cache. Däremot finns möjlighet för en länkad resurs att sparas i webbläsarens cache. Vid ett första anrop av en sida kommer det givetvis att innebära en tidsmässigt längre sidladdning, än om allt hade legat i ett enda dokument. Men detta beror på att det görs ett anrop på själva sidan, men givetvis även för samtliga länkade resurser. Vinsten kan man säga kommer nästa gång ett anrop görs till en tidigare laddad resurs. 
+
+####Åtgärd:
+Eventuell flytta över inlines till länkade filer. En eventuell prestandaförbättring kan dock vara tveksam då det inte görs speciellt många anrop till webbapplikationen. Åtgärden ses eventuellt som ej nödvändig. Däremot kan man ha det i åtanke om applikationen väsxer och blir mer omfattande.
