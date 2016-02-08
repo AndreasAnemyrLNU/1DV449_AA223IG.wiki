@@ -27,7 +27,7 @@ Vid inloggning saknas länkat script.
 ***
 
 ##Javascript
-En grundregel som är rekommenderat att följa är att man gör inlänkning till javascript efter att större delen av DOM-trädet har genomförts. Det betyder att om man som profesionell webbutvecklare väljer att placera en inlänkning på ett annat ställe än precis innan sluttaggen av body gör man det för att man vet att det inte påverkar användaren på ett negativst sätt. För denna applikationen bör man troligen placera inlänkningen från head till body.[1][5]
+En grundregel brukar rekommenderas är att man gör inlänkning till javascript först efter att större delen av DOM-trädet har genererats. Det betyder att om man som profesionell webbutvecklare väljer att placera inlänkningar på ett annat ställe gör man det förhoppningsvis, för att man vet att det inte påverkar användaren på ett negativt sätt. Vad gäller aktuell applikation gör man förmodligen en bättre alternativ genom att flytta länkningarna till position strax innan stängningen av bodytaggen skett.[1][5]
 
 ####Anrop:
 GET: localhost:3000
