@@ -26,7 +26,7 @@ Vid inloggning saknas länkat script. Kontrollera vad skriptet är ämnat för i
 
 ***
 
-##Javascript i slutet av body
+##Javascript i slutet av body (Problem)
 ####Teori
 Den grundregel som brukar rekommenderas är att inlänkning till javascript genomförs först efter att större delen av DOM-trädet har genererats. Det betyder att om man som profesionell webbutvecklare väljer att placera inlänkningar på ett annat ställe gör man det förhoppningsvis, för att man vet att det inte påverkar användaren på ett negativt sätt. Vad gäller aktuell applikation gör man förmodligen en bättre alternativ genom att flytta länkningarna till position strax innan stängningen av bodytaggen skett.[1][5]
 
@@ -41,7 +41,7 @@ Analysera koden och eventuellt flytta precis innan sluttaggen för body.
 
 ***
 
-##Minifiera Javascript
+##Minifiera Javascript (Problem)
 ####Teori
 För att påskynda inladdningn av javascript kan man till exempel använda sig av Douglas Crockfords minifieringsverktyg JSMin. Verktyget kan analysera koden och ta bort tecken som inte behöver finnas i den kod som publiceras. Detta omfattar till stor del kommentarer och white spaces 
 
@@ -95,3 +95,14 @@ För att påskynda inladdningn av javascript kan man till exempel använda sig a
 
 ####Åtgärd:
 Vad gäller jquery så behöver man inte som webbutvecklare minifiera befintlig kodbas på egen hand. Istället länkar man om till identisk skript i minifierad form. Detta skript finna hos Jquery. Det rekommenderas starkt då jquery blir tungt[2]
+
+***
+
+##CDN för bättre prestaqnd (PROBLEM)
+####Teori:
+För att få ytterligare snabbare laddningstid rekommenderas i många fall att man flyttar länkade resurser till ett "content delivery network". Något som absolut talar för ett CDN, är att användaren har/får tillgång till resurser på kortare avstånd. Vilket kommer att innebära kortare svarstider och snabbare leveranser av resurser. [6]
+
+***
+
+####Åtgärd:
+En första åtgärd är att testa att länka jquery till existerande CDN för att se om laddningstiderna blir bättre. Noterbart är att det är när applikationen publiceras som jämförelsen blir rättvis. Sitter man i sin lokala miljö har givetvis ett CDN mycket svårt att matcha din lokala dator.
