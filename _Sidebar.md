@@ -1,1 +1,1 @@
-[Säkerhetsproblem](asdf.se)
+[Säkerhetsproblem](sakerhetsproblem)
