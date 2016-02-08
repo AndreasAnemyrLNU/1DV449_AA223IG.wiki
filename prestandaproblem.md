@@ -27,6 +27,7 @@ Vid inloggning saknas länkat script. Kontrollera vad skriptet är ämnat för i
 ***
 
 ##Javascript i slutet av body
+####Teori
 En grundregel brukar rekommenderas är att man gör inlänkning till javascript först efter att större delen av DOM-trädet har genererats. Det betyder att om man som profesionell webbutvecklare väljer att placera inlänkningar på ett annat ställe gör man det förhoppningsvis, för att man vet att det inte påverkar användaren på ett negativt sätt. Vad gäller aktuell applikation gör man förmodligen en bättre alternativ genom att flytta länkningarna till position strax innan stängningen av bodytaggen skett.[1][5]
 
 ####Anrop:
