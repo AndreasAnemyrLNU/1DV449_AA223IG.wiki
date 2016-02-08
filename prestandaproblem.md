@@ -11,7 +11,7 @@ GET: localhost:3000
 * Chrome Inspector markerar saknad resurs med röd markering
 
 ####Åtgärd:
-Kontroller vikten av resursen. Alternativt rensa eller kommentera ut kod.
+Kontroller vikten av resursen. Alternativt rensa eller kommentera ut kod. 
 
 ***
 
