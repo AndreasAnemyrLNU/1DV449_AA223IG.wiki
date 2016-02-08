@@ -4,7 +4,7 @@ För att eliminera risken för onödigt många anrop mot en webbserver ligger de
 ***
 
 ####Anrop:
-localhost:3000
+GET: localhost:3000
 
 ####Åtgärd:
 Kontroller vikten av resursen. Alternativt rensa eller kommentera ut kod.
