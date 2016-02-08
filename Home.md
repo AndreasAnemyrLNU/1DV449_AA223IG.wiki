@@ -7,7 +7,7 @@ Laboration 2
 
 ***
 
-* **Frågeställningar**
+* **Frågeställningar att besvara**
  * Säkerhetsproblem
  * Prestandaproblem (främst front-end - vi fokuserar inte på kodoptimeringar i back-end)
  * Egna övergripande reflektioner
