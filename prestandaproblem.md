@@ -47,6 +47,8 @@ För att påskynda inladdningn av javascript kan man till exempel använda sig a
 
 * Exempel på minifierad javascript med hjälp av Crockfords JSMin. [2]
 
+***
+
     	for ( ; i < length; i++ ) {
 		// Only deal with non-null/undefined values
 		if ( (options = arguments[ i ]) != null ) {
@@ -83,3 +85,5 @@ För att påskynda inladdningn av javascript kan man till exempel använda sig a
 
 	// Return the modified object
 	return target;
+
+* Exempel på ej minifierad jquery kod från messy labbage.
