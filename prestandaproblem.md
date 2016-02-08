@@ -51,7 +51,7 @@ För att påskynda inladdningn av javascript kan man till exempel använda sig a
 
 ***
 
-####Ej minisierad Jquery
+####Ej minifierad Jquery
 
     	for ( ; i < length; i++ ) {
 		// Only deal with non-null/undefined values
