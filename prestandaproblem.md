@@ -14,3 +14,6 @@ Kontroller vikten av resursen. Alternativt rensa eller kommentera ut kod.
 Chrome Inspector markerar saknad resurs med röd markering
 
 ***
+
+###Inlänkade Javascript
+En grundregel som är rekommenderat att följa är att man gör inlänkning till javascript efter att större delen av DOM-trädet har genomförts. Det betyder att om man som profesionell webbutvecklare väljer att placera en inlänkning på ett annat ställe än precis innan sluttaggen av body gör man det för att man vet att det inte påverkar användaren på ett negativst sätt. För denna applikationen bör man troligen placera inlänkningen från head till body.
