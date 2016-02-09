@@ -19,7 +19,7 @@ Kontroller vikten av resursen. Alternativt rensa eller kommentera ut kod.
 POST: http://localhost:3000/message
 
 <img src="./missing_js.png" alt="Drawing" style="width: 20px;"/>
-* Chrome Inspector markerar bla ett saknar javascript som är inlänkat
+* Chrome Inspector markerar bla avsaknad av ett inlänkat javascript.
 
 ####Åtgärd:
 Vid inloggning saknas länkat script. Kontrollera vad skriptet är ämnat för innan länken tas bort. Ett alternativ är att kommentera ut det tills vidare.
