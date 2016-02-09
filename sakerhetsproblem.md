@@ -77,9 +77,13 @@ Radera JSON data efter utloggning. Eventuell kryptering är ett alternativ på d
 
 ####Påverkan/Följder
 
+![](./injection.png) 
+
+ * Bild visar genomför Sql injection som tillträde till att posta meddelanden. Noterbart är att inte användarnamn ens existerar.
 
 ####Åtgärd
-[X]
+Färhindar postning av otillåtna tecken och parameterisera frågor mot databasen. 
+[14]
 
 ***
 
