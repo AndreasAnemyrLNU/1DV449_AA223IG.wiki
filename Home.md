@@ -3,7 +3,7 @@
 Laboration 2 
 ***
  * Namn: Andréas Anemyr
- * Studenid: aa223ig
+ * Studentid: aa223ig
 
 ***
 
