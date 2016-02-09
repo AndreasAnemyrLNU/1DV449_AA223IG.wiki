@@ -31,3 +31,17 @@ I korthet innebär det att om servern har en route öppen för inkommande http f
 
 
 ***
+
+##Hantering av session (Problem)
+####Teori
+När man loggar in aktiveras en giltig session för användaren som endast borde vara giltig tills man väljer att logga ut. 
+[X]
+
+####Påverkan/Följder
+Loggar en användare in och genomför sina ärenden och sedan loggar ut så ska man inte längre komma åt ämnades sidor som hör till en inloggad.
+
+####Åtgärd
+När man väljer att logga ut måste man döda sessionen så att man inte ska kunna nå en sida ämnad för inloggad.
+[X]
+
+***
