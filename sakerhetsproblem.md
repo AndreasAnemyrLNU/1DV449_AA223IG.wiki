@@ -43,6 +43,8 @@ Loggar en användare in och genomför sina ärenden och sedan loggar ut så ska 
 ![](./session_lever.png) 
 *Bilden visar att session lever vidare trots att användaren loggar ut. Vill man som utvecklare ta till det säkra före det osäkra är bästa alternativet att helt döda sessionen hos node.js.
 
+![](./session_expired.png) 
+ *Bilden visar ...
 ####Åtgärd
 Döda session så att den inte kan stjälas. [10]
 
