@@ -17,3 +17,5 @@
 [9] Wikipedia [Online] Tillgänglig: https://en.wikipedia.org/wiki/Cross-site_request_forgery [Hämtad: 9 Februari, 2016]
 
 [10] “OWASP Top 10 2013-A2-Broken Authentication and Session Management", OWASP 3 February 2015 [Online] Tillgänglig: https://www.owasp.org/index.php/Top_10_2013-A2-Broken_Authentication_and_Session_Management
+
+[11] Charlie McConnell avianflu, “docs.nodejitsu.com" [Online] Tillgänglig: https://docs.nodejitsu.com/articles/file-system/how-to-store-local-config-data
