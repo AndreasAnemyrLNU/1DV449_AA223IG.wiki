@@ -1,23 +1,5 @@
 ##Säkerhetsproblem
 
-##CSRF (Problem)
-####Teori
-[X]
-
-####Påverkan/Följder
-
-
-####Åtgärd
-[X]
-
-***
-
-##CSRF (Problem)
-####Teori
-Applikationen är sårbar genom att anrop inte kontrolleras.
-
-[9]
-
 ####Påverkan/Följder
 Någon som lyckas med CSRF kan troligen göra allt som den inloggade användaren kunnat gjort.[9]
 
