@@ -94,6 +94,10 @@ En illasinnad hacker kan stjäla sessioner genom att placera en länk på ett fo
 
  * Johan Leitet (Linnéuniversitetet, Kalmar) föreläser 2011 i ämnet XSS lättbegripligt.
 
+![](./mess_xss.png) 
+
+ * Testar att trycka in skadlig kod på applikationen. Men olyckligt? resultat.
+
 ####Åtgärd
 Förhindra att skadlig kod (t.ex inline javascript) kan postas till formuläret.
 [13]
