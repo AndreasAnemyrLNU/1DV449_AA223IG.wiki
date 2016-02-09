@@ -85,14 +85,17 @@ Radera JSON data efter utloggning. Eventuell kryptering är ett alternativ på d
 
 ##XSS (Problem)
 ####Teori
-För att förhindra att man får in skadlig kod via ett formulär på exempelvis ett forum __måste__ indata valideras och escapas. Det bör betonas att validering på klient är till för en bättre användarupplevelse. Avsaknad av validering på server är strängeligen förbjudet.
-[X]
+För att förhindra att man får in skadlig kod via ett formulär på exempelvis ett forum __måste__ indata valideras och escapas. Det bör betonas att validering på klient är till för en bättre användarupplevelse. Avsaknad av validering på server är strängeligen förbjudet.[13]
 
 ####Påverkan/Följder
-En illasinnad hacker kan stjäla sessioner genom att placera en länk på ett forum. Vid klick på länken (skadlig kod) kommer man anropa hackerns server och kan på detta sätt sno åt sig sessioner. Därefter kan hackern agera som inloggad användare på forumet.
+En illasinnad hacker kan stjäla sessioner genom att placera en länk på ett forum. Vid klick på länken (skadlig kod) kommer man anropa hackerns server och kan på detta sätt sno åt sig sessioner. Därefter kan hackern agera som inloggad användare på forumet.[13]
+
+![](./leitet_xss.png) 
+
+ * Johan Leitet (Linnéuniversitetet, Kalmar) föreläser 2011 i ämnet XSS lättbegripligt.
 
 ####Åtgärd
 Förhindra att skadlig kod (t.ex inline javascript) kan postas till formuläret.
-[X]
+[13]
 
 ***
