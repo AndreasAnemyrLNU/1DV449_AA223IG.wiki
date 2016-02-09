@@ -34,14 +34,16 @@ I korthet innebär det att om servern har en route öppen för inkommande http f
 
 ##Hantering av session (Problem)
 ####Teori
-När man loggar in aktiveras en giltig session för användaren som endast borde vara giltig tills man väljer att logga ut. 
+Vid inloggning med giltig användare når man labby message formulär. Loggar man ut så dödas ej sessionen utan lever vidare.
 [X]
 
 ####Påverkan/Följder
-Loggar en användare in och genomför sina ärenden och sedan loggar ut så ska man inte längre komma åt ämnades sidor som hör till en inloggad.
+Loggar en användare in och genomför sina ärenden och sedan loggar ut så ska man inte längre komma åt ämnades sidor som hör till en inloggad. Eftersom sessionen fortfarande lever ges tillgång till formuläret återigen om man anropar http://localhost:3000/message med en GET. Dessutom ges full tillgång till en komplett lista av samtliga användare vilket tyder på en felaktig implemenation.
+
+(./message_data.png)
+ *Bilden visar ett en GET till http://localhost:3000/message/data gör det möjligt att komma oskyddat JSON-data trots att man loggat ut.
 
 ####Åtgärd
-När man väljer att logga ut måste man döda sessionen så att man inte ska kunna nå en sida ämnad för inloggad.
-[X]
+Döda session så att den inte kan stjälas. Lagra inte meddelande[X]
 
 ***
