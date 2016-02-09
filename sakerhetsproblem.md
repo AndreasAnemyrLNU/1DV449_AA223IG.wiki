@@ -40,9 +40,11 @@ Radera JSON data efter utloggning. Eventuell kryptering är ett alternativ på d
 
 ##SQL Injection (Problem)
 ####Teori
-[X]
+Genom att göra en sql injection genom exempelvis ett formulär är det fullt möjligt att få en databashanterare att utföra andra saker än de sakerna som utvecklarens avsikt var. 
+[14]
 
 ####Påverkan/Följder
+Risken finns att känslig data från databasen läcker ut och att en illasinnad person åsamkar skador på databasen och dess användare. 
 
 ![](./injection.png) 
 
@@ -50,6 +52,7 @@ Radera JSON data efter utloggning. Eventuell kryptering är ett alternativ på d
 
 ####Åtgärd
 Färhindar postning av otillåtna tecken och parameterisera frågor mot databasen. 
+Skapa en roll med begränsad rättighet för applikationen. På det sättet kan man förhindra skador av värre sort.
 [14]
 
 ***
