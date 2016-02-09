@@ -96,7 +96,7 @@ En illasinnad hacker kan stjäla sessioner genom att placera en länk på ett fo
 
 ![](./mess_xss.png) 
 
- * Testar att trycka in skadlig kod på applikationen. Men olyckligt? resultat.
+ * Testar att trycka in skadlig kod på applikationen. Med ett olyckligt? resultat. Bilden visar här att informatione kan fås genom en popup vilket i sig inte innebär något speciellt. Men säg att en hacker istället väljer att vidarebefordar session till en server för att läsa av id för sessionen så är det en allvarlig säkerhetsbrist.
 
 ####Åtgärd
 Förhindra att skadlig kod (t.ex inline javascript) kan postas till formuläret.
