@@ -44,7 +44,7 @@ Loggar en användare in och genomför sina ärenden och sedan loggar ut så ska 
 *Bilden visar ett en GET till http://localhost:3000/message/data gör det möjligt att komma oskyddat JSON-data trots att man loggat ut.
 
 ####Åtgärd
-Döda session så att den inte kan stjälas. Lagra inte meddelande[X]
+Döda session så att den inte kan stjälas. [10]
 
 ***
 
@@ -61,6 +61,7 @@ Döda session så att den inte kan stjälas. Lagra inte meddelande[X]
  * Bilden visar att man kan komma JSON-data där man enkelt kan se vad en användare skrivit.
 
 ####Åtgärd
+Lagra inte JSON i en webbläsares efter att man loggat ut. Ett laternativ
 [X]
 
 ***
