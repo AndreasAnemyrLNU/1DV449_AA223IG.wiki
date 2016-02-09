@@ -66,8 +66,6 @@ Radera JSON data efter utloggning. Eventuell kryptering är ett alternativ på d
 
 ***
 
-##Säkerhetsproblem
-
 ##SQL Injection (Problem)
 ####Teori
 [X]
