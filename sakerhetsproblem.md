@@ -52,7 +52,8 @@ Döda session så att den inte kan stjälas. [10]
 
 ##JSON ej skyddat (Problem)
 ####Teori
-[X]
+Json är ett flexibelt format för hantering av data. Känslig data är lätt åtkomligt om det lagras i klartext.
+[12]
 
 ####Påverkan/Följder
 
@@ -61,7 +62,7 @@ Döda session så att den inte kan stjälas. [10]
  * Bilden visar att man kan komma JSON-data där man enkelt kan se vad en användare skrivit.
 
 ####Åtgärd
-Raderaa JSON data efter utloggning. Vill man dessutom införa persistent lagring av meddelande får man lagra JSON mot någon form av databas.[X]
+Radera JSON data efter utloggning. Eventuell kryptering är ett alternativ på den lokala datorn för att försvåra för en vanlig användare att komma åt känslig daga. Vill man dessutom införa persistent lagring av meddelande får man lagra JSON mot någon form av databas.[11]
 
 ***
 
