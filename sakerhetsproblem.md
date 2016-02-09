@@ -40,8 +40,8 @@ Vid inloggning med giltig användare når man labby message formulär. Loggar ma
 ####Påverkan/Följder
 Loggar en användare in och genomför sina ärenden och sedan loggar ut så ska man inte längre komma åt ämnades sidor som hör till en inloggad. Eftersom sessionen fortfarande lever ges tillgång till formuläret återigen om man anropar http://localhost:3000/message med en GET. Dessutom ges full tillgång till en komplett lista av samtliga användare vilket tyder på en felaktig implemenation.
 
-(./message_data.png)
- *Bilden visar ett en GET till http://localhost:3000/message/data gör det möjligt att komma oskyddat JSON-data trots att man loggat ut.
+![](./message_data.png) 
+*Bilden visar ett en GET till http://localhost:3000/message/data gör det möjligt att komma oskyddat JSON-data trots att man loggat ut.
 
 ####Åtgärd
 Döda session så att den inte kan stjälas. Lagra inte meddelande[X]
