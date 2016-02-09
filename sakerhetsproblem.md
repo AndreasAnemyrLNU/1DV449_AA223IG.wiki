@@ -51,7 +51,7 @@ Risken finns att känslig data från databasen läcker ut och att en illasinnad 
  * Bild visar genomför Sql injection som tillträde till att posta meddelanden. Noterbart är att inte användarnamn ens existerar.
 
 ####Åtgärd
-Färhindar postning av otillåtna tecken och parameterisera frågor mot databasen. 
+Förhinda postningar av otillåtna tecken och parameterisera samtliga mot databasen. 
 Skapa en roll med begränsad rättighet för applikationen. På det sättet kan man förhindra skador av värre sort.
 [14]
 
