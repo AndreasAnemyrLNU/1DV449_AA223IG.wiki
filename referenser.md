@@ -21,3 +21,5 @@
 [11] Charlie McConnell avianflu, “docs.nodejitsu.com" [Online] Tillgänglig: https://docs.nodejitsu.com/articles/file-system/how-to-store-local-config-data [Hämtad 9 Februari, 2016 ]
 
 [12] w3Schools http://www.w3schools.com/js/js_json.asp [Hämtad 9 Februari, 2016 ]
+
+[13] Linnéuniversitetet, "Johan Leitet 2011", [Online] Tillgänglig https://www.youtube.com/watch?time_continue=2&v=KiWJ8D-kHiI [Hämtad: 9 Februar, 2016]
