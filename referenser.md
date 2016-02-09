@@ -15,3 +15,5 @@
 [8] S.S Författare, "Rule 8: Make Javascript and CSS external," i High Performance Web Sites: Essential Knowledge for Frontend Engineers, Andy Orman, United States of America: O'reilley, 2007.
 
 [9] Wikipedia [Online] Tillgänglig: https://en.wikipedia.org/wiki/Cross-site_request_forgery [Hämtad: 9 Februari, 2016]
+
+[10] “OWASP Top 10 2013-A2-Broken Authentication and Session Management", OWASP 3 February 2015 [Online] Tillgänglig: https://www.owasp.org/index.php/Top_10_2013-A2-Broken_Authentication_and_Session_Management
