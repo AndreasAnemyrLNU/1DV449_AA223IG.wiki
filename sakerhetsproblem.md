@@ -46,10 +46,10 @@ Loggar en användare in och genomför sina ärenden och sedan loggar ut så ska 
 
 ![](./session_expired.png) 
  
- * Bilden visar ...
+ * Bilden visar terminalfösnter för aktivitet hos node.js. Servern verkar vara inställd på en automatisk rensning av session vid efter en tid. Det är absolut inte tillräckligt[13]
 
 ####Åtgärd
-Döda session så att den inte kan stjälas. [10]
+Döda/radera session så att den inte kan stjälas av någon annan part. [10]
 
 ***
 
