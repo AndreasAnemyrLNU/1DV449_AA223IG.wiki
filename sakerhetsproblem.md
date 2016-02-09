@@ -61,8 +61,7 @@ Döda session så att den inte kan stjälas. [10]
  * Bilden visar att man kan komma JSON-data där man enkelt kan se vad en användare skrivit.
 
 ####Åtgärd
-Lagra inte JSON i en webbläsares efter att man loggat ut. Ett laternativ
-[X]
+Raderaa JSON data efter utloggning. Vill man dessutom införa persistent lagring av meddelande får man lagra JSON mot någon form av databas.[X]
 
 ***
 
